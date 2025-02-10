@@ -1,10 +1,10 @@
 # Bienvenido a mi wiki LTAW-Practicas!
 
-![](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P0/banner.webp)
+![](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P0/wiki/banner.webp)
 
 ***
 
-## **ÍNDICE DE CONTENIDO**
+## **Índice de contenido**
 
 * CV
 * Descripción técnica del equipo
@@ -18,27 +18,38 @@
 * Nombre: Carlos Gómez-Escalonilla del Casar
 
 
-* Contacto: [ca.gomezescalon.2019@alumnos.urjc.es](<ahref="mailto:tuemail@example.com?subject=Consultabody=Hola,%20quiero%20hacer%20una%20consulta.">Enviar correo</a>)
+* Contacto: [ca.gomezescalon.2019@alumnos.urjc.es]() FALTA PONER EL ENLACE AL CORREO BIEN
 
 
 * Formación:
-    * Bachillerato científico en IES Aldebarán en Fuensalida, Toledo (2017 - 2019)
-    * Grado en Ingeniería en Sistemas audiovisuales y Multimedia en Universidad Rey Juan Carlos (2019 - Actualidad)
-    * Curso de socorrismo y salvamento acuático por la FSSCLM en Toledo (Federación de Salvamento y Soccorismo Castilla la Mancha)
+    * Bachillerato científico en IES Aldebarán en Fuensalida, Toledo. _2017 - 2019_
+    * Grado en Ingeniería en Sistemas audiovisuales y Multimedia en Universidad Rey Juan Carlos. _2019 - Actualidad_
+    * Curso de socorrismo y salvamento acuático por la FSSCLM en Toledo (Federación de Salvamento y Soccorismo Castilla la Mancha). _2019_
 
 
 * Experiencia laboral:
-    * Socorrista acuático en el Ayuntamiento de Fuensalida y en el Ayuntamiento de Camarena. Verano de 2019
-    * Mozo de carga en Transportes Rodríguez (Fuensalida). Verano de 2022
-    * Mozo de almacén en Logifashion. Verano de 2023
-    * Monitor de ocio y tiempo libre en Paintball Action Live Madrid. Enero de 2024 - Actualidad
+    * Socorrista acuático en el Ayuntamiento de Fuensalida y en el Ayuntamiento de Camarena. _Verano de 2019_
+    * Mozo de carga en Transportes Rodríguez (Fuensalida). _Verano de 2022_
+    * Mozo de almacén en Logifashion. _Verano de 2023_
+    * Monitor de ocio y tiempo libre en Paintball Action Live Madrid. _Enero de 2024 - Actualidad_
 
 ***
 
-## **DESCRIPCIÓN TÉCNICA**
+## **Descripción técica de mi equipo**
+
+FALTA AÑADIR DESCRIPCION TENCNICA
 
 
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
+***
+
+## **Licencia**
+
+![](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P0/wiki/licencia.png)
+
+***
+
+
+
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
