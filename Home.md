@@ -1,6 +1,6 @@
 # Bienvenido a mi wiki LTAW-Practicas!
 
-![](/home/alumnos/carlosge/LTAW/LTAW-Practicas/P0/banner.webp)
+![](https://github.com/carlosgomezcasar/LTAW-Practicas/tree/main/P0)
 
 Crea la wiki asociada a tu repositorio LTAW-Practicas. La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
