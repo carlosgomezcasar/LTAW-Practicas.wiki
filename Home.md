@@ -1,5 +1,7 @@
 Welcome to the LTAW-Practicas wiki!
 
+[/home/alumnos/carlosge/LTAW/LTAW-Practicas/P0/banner.webp]
+
 Crea la wiki asociada a tu repositorio LTAW-Practicas. La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
