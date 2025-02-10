@@ -15,14 +15,10 @@
 
 ## **CV**
 
-* Nombre:
-
-Carlos Gómez-Escalonilla del Casar
+* Nombre: Carlos Gómez-Escalonilla del Casar
 
 
-* Contacto:
-
-[ca.gomezescalon.2019@alumnos.urjc.es]() FALTA PONER EL ENLACE AL CORREO BIEN
+* Contacto: [ca.gomezescalon.2019@alumnos.urjc.es]() FALTA PONER EL ENLACE AL CORREO BIEN
 
 
 * Formación:
