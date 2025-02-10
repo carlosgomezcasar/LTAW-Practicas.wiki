@@ -19,7 +19,7 @@
 * Contacto: [ca.gomezescalon.2019@alumnos.urjc.es](https://www.microsoft.com/es-es/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook)
 * Formación:
 
-   *Bachillerato científico en IES Aldebarán en Fuensalida, Toledo (2017 - 2019)
+    * Bachillerato científico en IES Aldebarán en Fuensalida, Toledo (2017 - 2019)
 
 
 Grado en Ingeniería en Sistemas audiovisuales y Multimedia en Universidad Rey Juan Carlos (2019 - Actualidad)
