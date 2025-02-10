@@ -16,11 +16,17 @@
 ## **CV**
 
 * Nombre: Carlos Gómez-Escalonilla del Casar
-* Contacto: [ca.gomezescalon.2019@alumnos.urjc.es](https://www.microsoft.com/es-es/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook)
+
+
+* Contacto: [ca.gomezescalon.2019@alumnos.urjc.es](<ahref="mailto:tuemail@example.com?subject=Consultabody=Hola,%20quiero%20hacer%20una%20consulta.">Enviar correo</a>)
+
+
 * Formación:
     * Bachillerato científico en IES Aldebarán en Fuensalida, Toledo (2017 - 2019)
     * Grado en Ingeniería en Sistemas audiovisuales y Multimedia en Universidad Rey Juan Carlos (2019 - Actualidad)
     * Curso de socorrismo y salvamento acuático por la FSSCLM en Toledo (Federación de Salvamento y Soccorismo Castilla la Mancha)
+
+
 * Experiencia laboral:
     * Socorrista acuático en el Ayuntamiento de Fuensalida y en el Ayuntamiento de Camarena. Verano de 2019
     * Mozo de carga en Transportes Rodríguez (Fuensalida). Verano de 2022
