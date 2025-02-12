@@ -6,10 +6,10 @@
 
 ## **Índice de contenido**
 
-* CV
-* Descripción técnica del equipo
-* Enlaces
-* Licencia
+* [CV](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki#cv)
+* [Descripción técnica del equipo](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki#descripci%C3%B3n-t%C3%A9cica-de-mi-equipo)
+* [Enlaces]()
+* [Licencia](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki#licencia)
 
 ***
 
@@ -18,13 +18,15 @@
 * Nombre: Carlos Gómez-Escalonilla del Casar
 
 
-* Contacto: [ca.gomezescalon.2019@alumnos.urjc.es]() FALTA PONER EL ENLACE AL CORREO BIEN
+* Contacto:
+    * [ca.gomezescalon.2019@alumnos.urjc.es](mailto:ca.gomezescalon.2019@alumnos.urjc.es) 
+    * [Github](https://github.com/carlosgomezcasar)
 
 
 * Formación:
     * Bachillerato científico en IES Aldebarán en Fuensalida, Toledo. _2017 - 2019_
-    * Grado en Ingeniería en Sistemas audiovisuales y Multimedia en Universidad Rey Juan Carlos. _2019 - Actualidad_
     * Curso de socorrismo y salvamento acuático por la FSSCLM en Toledo (Federación de Salvamento y Soccorismo Castilla la Mancha). _2019_
+    * Grado en Ingeniería en Sistemas audiovisuales y Multimedia en Universidad Rey Juan Carlos. _2019 - Actualidad_
 
 
 * Experiencia laboral:
@@ -37,11 +39,9 @@
 
 ## **Descripción técica de mi equipo**
 
-FALTA AÑADIR DESCRIPCION TENCNICA
-
 | **CPU** | **RAM** | **SSD**| **GPU**| **S.O** |
 |---------|-------|------|------|------|
-|         |       |      |      |      |
+| AMD A10-7700K | 16 GB | 1 TB | Nvidia GeForce GTX 1050 | Windows 10 x64 |
 
 
 ***
@@ -50,10 +50,4 @@ FALTA AÑADIR DESCRIPCION TENCNICA
 
 ![](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P0/wiki/licencia.png)
 
-
 ***
-
-
-
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
