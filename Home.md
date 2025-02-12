@@ -8,6 +8,7 @@
 
 * [CV](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki#cv)
 * [Descripción técnica del equipo](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki#descripci%C3%B3n-t%C3%A9cica-de-mi-equipo)
+* [Enlaces](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki#enlaces)
 * [Licencia](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki#licencia)
 
 ***
@@ -41,6 +42,13 @@
 |---------|-------|------|------|------|
 | AMD A10-7700K | 16 GB | 1 TB | Nvidia GeForce GTX 1050 | Windows 10 x64 |
 
+
+***
+
+## **Enlaces**
+
+* [URJC](https://www.urjc.es/)
+* [Laboratorios de la EIF](https://labs.eif.urjc.es/)
 
 ***
 
