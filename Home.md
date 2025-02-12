@@ -24,7 +24,6 @@
 
 * Formación:
     * Bachillerato científico en IES Aldebarán en Fuensalida, Toledo. _2017 - 2019_
-    * Curso de socorrismo y salvamento acuático por la FSSCLM en Toledo (Federación de Salvamento y Soccorismo Castilla la Mancha). _2019_
     * Grado en Ingeniería en Sistemas audiovisuales y Multimedia en Universidad Rey Juan Carlos. _2019 - Actualidad_
 
 
