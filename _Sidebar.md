@@ -1,3 +1,3 @@
-# **Mis prácticas de LTAW**
+# **Mis prácticas**
 
 * [Práctica 0](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki)
