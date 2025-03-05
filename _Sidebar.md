@@ -1,6 +1,6 @@
 # **Prácticas**
 
-* [Práctica 1](https://github.com/carlosgomezcasar/LTAW-Practicas/tree/main/P1)
+* [Práctica 1](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki)
 
 ***
 
