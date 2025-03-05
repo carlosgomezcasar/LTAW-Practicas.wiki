@@ -1,3 +1,9 @@
+# **Prácticas**
+
+* [Práctica 1](https://github.com/carlosgomezcasar/LTAW-Practicas/tree/main/P1)
+
+***
+
 # **Respositorio de prácticas**
 
 * _[Práctica 0](https://github.com/carlosgomezcasar/LTAW-Practicas/tree/main/P0)_
@@ -7,8 +13,3 @@
 * _[Práctica 4](https://github.com/carlosgomezcasar/LTAW-Practicas/tree/main/P4)_
 * _[Práctica 5](https://github.com/carlosgomezcasar/LTAW-Practicas/tree/main/P5)_
 
-***
-
-# **Prácticas:**
-
-* [Práctica 1](https://github.com/carlosgomezcasar/LTAW-Practicas/tree/main/P1)
