@@ -1,4 +1,4 @@
-# WIKI PRÁCTICA 1: Tienda de guitarras
+# PRÁCTICA 1: Tienda de guitarras
 
 
 
