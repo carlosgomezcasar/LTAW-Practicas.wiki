@@ -1,4 +1,4 @@
-## **Respositorio de mis prácticas**
+# **Respositorio de mis prácticas**
 
 * _[Práctica 0](https://github.com/carlosgomezcasar/LTAW-Practicas/tree/main/P0)_
 * _[Práctica 1](https://github.com/carlosgomezcasar/LTAW-Practicas/tree/main/P1)_
