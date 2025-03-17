@@ -1,0 +1,1 @@
+![https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P0/wiki/licencia.png](licencia)
