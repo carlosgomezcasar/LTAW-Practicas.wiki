@@ -1,5 +1,9 @@
 # MI TIENDA DE GUITARRAS - DOCUMENTACIÓN
 
+
+***
+
+
 ## ÍNDICE
 
 * [Manual de Usuario](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#manual-de-usuario)
@@ -32,3 +36,8 @@ Para poner en marcha la aplicación, sigue estos pasos:
 
 * Implementacion del formulario en la pagina principal.
 * Añadir el recurso /ls, que es una puerta trasera. Al solicitarse este recurso genera una pagína html dinámica con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal.
+
+
+***
+
+![https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P0/wiki/licencia.png](licencia)
