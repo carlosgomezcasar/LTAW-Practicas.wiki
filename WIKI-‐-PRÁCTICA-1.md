@@ -40,4 +40,4 @@ Para poner en marcha la aplicación, sigue estos pasos:
 
 ***
 
-![https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P0/wiki/licencia.png](licencia)
+![licencia](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P0/wiki/licencia.png?raw=true)
