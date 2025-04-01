@@ -6,9 +6,9 @@
 
 ## ÍNDICE
 
-* [Manual de Usuario](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#manual-de-usuario)
-* [Funcionamiento](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#funcionamiento)
-* [Mejoras](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#mejoras)
+* [Manual de Usuario](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/WIKI-%E2%80%90-PR%C3%81CTICA-1#manual-de-usuario)
+* [Funcionamiento](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/WIKI-%E2%80%90-PR%C3%81CTICA-1#funcionamiento)
+* [Mejoras](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/WIKI-%E2%80%90-PR%C3%81CTICA-1#mejoras)
 
 ## MANUAL DE USUARIO
 
@@ -20,7 +20,9 @@ El servidor ha sido desarrollado con nodle.js y se encuentra en el archivo tiend
 * Inicio del servidor con el método `.listen()` en el puerto especificado.
 
 ### Front-end
-El front muestra diferentes tipos de guitarras divididas en distinas categorías: guitarras eléctricas, acústicas, clásicas y bajos eléctricos. Cada categoría muestra una sección de cuatro guitarras donde por cada una de ellas muestra una imagen, sus principales características y su precio. En cuanto al estilo, está conformado por un único archivo `tienda.css` al que hacen referencia todos los HTML para mostrar un estilo coherente. En la página principal se incluye una barra inferior donde se exponen los métodos de pago aceptados y también se muestra un formulario para que el usuario de la tienda se pueda poner en contacto con la tienda para consultar cualquier tipo de duda. Al enviar al formulario se genera una página HTML con un mensaje de error.
+El front muestra diferentes tipos de guitarras divididas en distinas categorías: guitarras eléctricas, acústicas, clásicas y bajos eléctricos. Cada categoría muestra una sección de cuatro guitarras donde por cada una de ellas muestra una imagen, sus principales características y su precio.
+
+En cuanto al estilo, está conformado por un único archivo `tienda.css` al que hacen referencia todos los HTML para mostrar un estilo coherente. En la página principal se incluye una barra inferior donde se exponen los métodos de pago aceptados y también se muestra un formulario para que el usuario de la tienda se pueda poner en contacto con la tienda para consultar cualquier tipo de duda. Al enviar al formulario se genera una página HTML con un mensaje de error.
 
 ## FUNCIONAMIENTO
 
