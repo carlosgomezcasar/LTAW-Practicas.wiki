@@ -1,6 +1,6 @@
 # MI TIENDA DE GUITARRAS - DOCUMENTACIÓN
 
-
+![captura de la tienda](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P1/public/capturatiendaa.png)
 ***
 
 
