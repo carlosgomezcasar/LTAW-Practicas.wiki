@@ -33,11 +33,18 @@ Para poner en marcha la aplicación, sigue estos pasos:
 3. Abre una terminal en la carpeta descargada y ejecuta el comando node `tienda.js`.
 4. Una vez que la terminal muestre el mensaje Servidor ejecutándose en `http://localhost:8001`, abre tu navegador y visita la dirección indicada.
 
+VÍDEO DEMOSTRATIVO:
+![Vídeo demostrativo](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P1/public/p1_video1_1.gif)
+
+
 ## MEJORAS
 
 
 * Implementacion del formulario en la pagina principal.
 * Añadir el recurso /ls, que es una puerta trasera. Al solicitarse este recurso genera una pagína html dinámica con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal.
+
+VÍDEO DEMOSTRATIVO DEL FORMULARIO:
+![Vídeo demostrativo del formulario](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P1/public/p1_video2_1.gif)
 
 
 ***
