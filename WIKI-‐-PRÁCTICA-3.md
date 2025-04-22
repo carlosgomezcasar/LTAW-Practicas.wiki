@@ -11,21 +11,17 @@
 * [Mejoras](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/WIKI-%E2%80%90-PR%C3%81CTICA-3#mejoras)
 
 
-## FUNCIONAMIENTO
+## MANUAL DE USUARIO
 
 Para poner en marcha la aplicación, sigue estos pasos:
 
 
-## MANUAL DE USUARIO
+## FUNCIONAMIENTO
 
 ### Servidor web
 
 
 ### Front-end
-
-
-## FUNCIONAMIENTO
-
 
 
 VÍDEO DEMOSTRATIVO:
