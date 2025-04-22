@@ -6,7 +6,7 @@
 
 ## ÍNDICE
 
-* [Introducción](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/WIKI-%E2%80%90-PR%C3%81CTICA-3#introduccion)
+* [Introducción](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/WIKI-%E2%80%90-PR%C3%81CTICA-3#introducción)
 * [Manual de Usuario](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/WIKI-%E2%80%90-PR%C3%81CTICA-3#manual-de-usuario)
 * [Funcionamiento](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/WIKI-%E2%80%90-PR%C3%81CTICA-3#funcionamiento)
 * [Mejoras](https://github.com/carlosgomezcasar/LTAW-Practicas/wiki/WIKI-%E2%80%90-PR%C3%81CTICA-3#mejoras)
