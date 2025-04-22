@@ -36,6 +36,10 @@ Para poner en marcha la aplicación, deberás seguir los siguientes pasos:
 
 ## FUNCIONAMIENTO
 
+VÍDEO DEMOSTRATIVO:
+![Vídeo demostrativo](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P3/p3_video.gif)
+
+
 ### Back-end
 **SERVIDOR WEB:**
 
@@ -58,11 +62,7 @@ En el lado del cliente, se manejan las interacciones del usuario y los mensajes.
 A modo de mejora se implementa una función de audio que reproduce un sonido cada vez que se envía un mensaje. 
 
 ### Front-end
-
-
-VÍDEO DEMOSTRATIVO:
-![Vídeo demostrativo](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P3/p3_video.gif)
-
+En cuanto al front, encontramos un panel lateral donde se muestra una lista con los usuarios conectados, el resto de la pantalla está destinado al chat. Se ha utilizado _HTML_ y _CSS_ para estructurar la página web.
 
 
 ## MEJORAS
