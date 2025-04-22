@@ -17,6 +17,23 @@
 Se trata de una aplicación Web de Chat, en el que múltiples usuarios puedan hablar entre sí a través del Navegador. La aplicación consiste en un programa servidor hecho en nodejs, al que se conectan los clientes desde los navegadores. Para el intercambio de datos entre los clientes y el servidor se utiliza la biblioteca socket.io. Además, la aplicación web se desarrolla utilizando el paquete express de Node.
 
 
+## MANUAL DE USUARIO
+
+Para poner en marcha la aplicación, deberás seguir los siguientes pasos:
+
+1.  Instalar Node.js en el ordenador
+2.  Descargar la carpeta [P3](https://github.com/jvelles/LTAW-Practicas/tree/main/P3) del repositorio
+3.  Abrir un terminal en la carpeta descargada y ejecutar los siguientes comandos:
+
+* `npm install`
+* `npm i express`
+* `npm i http`
+* `npm i socket.io`
+
+4. Iniciar el servidor ejecutando node server.js
+5. Abrir un navegador y acceder a `http://localhost:8081`
+
+
 ## FUNCIONAMIENTO
 
 ### Back-end
@@ -46,23 +63,6 @@ A modo de mejora se implementa una función de audio que reproduce un sonido cad
 VÍDEO DEMOSTRATIVO:
 ![Vídeo demostrativo](https://github.com/carlosgomezcasar/LTAW-Practicas/blob/main/P3/p3_video.gif)
 
-
-
-## MANUAL DE USUARIO
-
-Para poner en marcha la aplicación, deberás seguir los siguientes pasos:
-
-1.  Instalar Node.js en el ordenador
-2.  Descargar la carpeta [P3](https://github.com/jvelles/LTAW-Practicas/tree/main/P3) del repositorio
-3.  Abrir un terminal en la carpeta descargada y ejecutar los siguientes comandos:
-
-* `npm install`
-* `npm i express`
-* `npm i http`
-* `npm i socket.io`
-
-4. Iniciar el servidor ejecutando node server.js
-5. Abrir un navegador y acceder a `http://localhost:8081`
 
 
 ## MEJORAS
