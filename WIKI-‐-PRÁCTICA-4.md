@@ -34,7 +34,9 @@ Para poner en marcha la aplicación, deberás seguir los siguientes pasos:
 
 4. Iniciar la aplicación ejecutando en un terminal en la carpeta descargada `npm start`.
 
-Esto abrirá directamente la aplicación de Electron. Para acceder al chat como usuario, basta con hacer click sobre la dirección IP mostrada, o bien copiarla y pegarla en cualquier navegador. Otra forma de acceder es escaneando el código QR,
+Esto abrirá directamente la aplicación de Electron. Para acceder al chat como usuario, basta con hacer click sobre la dirección IP mostrada, o bien copiarla y pegarla en cualquier navegador.
+
+MEJORA: Otra forma de acceder, es escaneando el código QR.
 
 
 ## FUNCIONAMIENTO
